@@ -1,0 +1,63 @@
+export type Project = {
+  id: string;
+  title: string;
+  description: string;
+  technologies: string[];
+  url: string;
+  githubUrl: string;
+  placeholder: boolean;
+  illustration: 'laptop' | 'shield' | 'code';
+};
+
+export const portfolio = {
+  name: 'Ushna Dilshad',
+  title: 'First Semester BS Cyber Security Student',
+  welcome: 'Welcome to my little corner of the internet',
+  introduction: 'Beginning my journey in technology and cybersecurity, one new idea at a time. Curious by nature, inspired by learning, and excited for what comes next.',
+  about: [
+    'Hi, I’m Ushna — a first-semester BS Cyber Security student at the beginning of my journey in technology. I’m exploring the foundations of programming and discovering the world of cybersecurity.',
+    'I believe every small step is a chance to grow. Beyond the screen, you’ll find me enjoying a good book, sports, horse riding, or music.',
+  ],
+  interests: ['Reading books', 'Sports', 'Horse riding', 'Music'],
+  education: { program: 'BS Cyber Security', semester: 'First Semester' },
+  skills: [
+    { category: 'Programming & Development', icon: 'code', entries: ['C++ Programming', 'HTML', 'CSS'] },
+    { category: 'Creative Skills', icon: 'creative', entries: ['Basic Editing Skills'] },
+    { category: 'Personal & Professional Skills', icon: 'personal', entries: ['Time Management', 'Problem Solving'] },
+  ],
+  projects: [
+    { id: 'project-1', title: 'Your project title', description: 'Placeholder: replace with your project. Add what you built, what you learned, and the tools you used.', technologies: ['Technologies to add'], url: '', githubUrl: '', placeholder: true, illustration: 'laptop' },
+    { id: 'project-2', title: 'Your project title', description: 'Placeholder: replace with your project. Add what you built, what you learned, and the tools you used.', technologies: ['Technologies to add'], url: '', githubUrl: '', placeholder: true, illustration: 'shield' },
+    { id: 'project-3', title: 'Your project title', description: 'Placeholder: replace with your project. Add what you built, what you learned, and the tools you used.', technologies: ['Technologies to add'], url: '', githubUrl: '', placeholder: true, illustration: 'code' },
+  ] satisfies Project[],
+  showAchievements: true,
+  achievement: { title: 'A space for future milestones', description: 'Placeholder: add your real achievements or certifications here. No achievements or certifications have been provided yet.' },
+  contact: {
+    introduction: 'A conversation, a shared idea, or a new learning opportunity — I’d love to connect.',
+    email: '',
+    linkedinUrl: '',
+    githubUrl: '',
+    // FORM ENDPOINT: Add an HTTPS form service URL here when you are ready.
+    formEndpoint: '',
+  },
+};
+
+export function safeWebUrl(value: string): string | null {
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' || url.protocol === 'http:' ? url.href : null;
+  } catch { return null; }
+}
+
+export function emailLink(value: string): string | null {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) ? `mailto:${value}` : null;
+}
+
+export type ContactValues = { name: string; email: string; message: string };
+export function validateContact(values: ContactValues): Partial<Record<keyof ContactValues, string>> {
+  const errors: Partial<Record<keyof ContactValues, string>> = {};
+  if (!values.name.trim()) errors.name = 'Please enter your name.';
+  if (!emailLink(values.email.trim())) errors.email = 'Please enter a valid email address.';
+  if (!values.message.trim()) errors.message = 'Please enter a message.';
+  return errors;
+}

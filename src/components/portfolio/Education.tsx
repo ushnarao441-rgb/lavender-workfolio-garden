@@ -1,0 +1,4 @@
+import { GraduationCap } from 'lucide-react';
+import { portfolio } from '@/data/portfolio';
+import { SectionHeading } from './shared/SectionHeading';
+export function Education() { return <section id="education" className="section section-tinted"><div className="page-width reveal"><SectionHeading eyebrow="My academic journey" title="A foundation for the future." centered /><article className="education-entry"><span className="icon-tile shrink-0"><GraduationCap size={24} aria-hidden="true" /></span><div><p className="small-label">Program</p><h3>{portfolio.education.program}</h3><p className="text-sm text-muted-foreground">Semester: {portfolio.education.semester}</p></div></article></div></section>; }

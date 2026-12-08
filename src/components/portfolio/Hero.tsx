@@ -1,0 +1,7 @@
+import { ArrowDown, ArrowUpRight, Heart, Sparkles } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { portfolio } from '@/data/portfolio';
+
+export function Hero({ illustration }: { illustration: string }) {
+  return <section id="home" className="hero"><div className="page-width hero-layout"><div><div className="welcome-tag"><Sparkles size={13} aria-hidden="true" />{portfolio.welcome}</div><p className="eyebrow">Curious mind. A new beginning.</p><h1>Ushna<br /><span>Dilshad</span></h1><p className="hero-title">{portfolio.title}</p><p className="hero-description">{portfolio.introduction}</p><div className="hero-actions"><Button asChild className="portfolio-cta"><a href="#projects">Explore My Portfolio <ArrowDown aria-hidden="true" /></a></Button><Button asChild variant="outline" className="portfolio-cta"><a href="#contact">Contact Me <ArrowUpRight aria-hidden="true" /></a></Button></div><p className="hero-footnote"><Heart size={12} aria-hidden="true" /> Learning, growing, and enjoying the journey.</p></div><div className="hero-art"><img src={illustration} alt="A friendly lavender robot studying at a laptop, with books and a cybersecurity lock" fetchPriority="high" /><div className="art-caption">A little curiosity. A lot of possibilities.</div></div></div><div className="hero-bottom" aria-hidden="true" /></section>;
+}

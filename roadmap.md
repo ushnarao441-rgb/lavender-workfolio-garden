@@ -1,0 +1,5 @@
+# Portfolio roadmap
+- [x] Build all portfolio sections with centralized editable content and cohesive lavender artwork.
+- [x] Implement scrolling navigation, mobile menu, safe project/link placeholders, and validated honest contact form.
+- [x] Verify mobile, tablet, desktop interactions and accessibility; add rule tests.
+- [x] Document setup, content editing, and missing personal details.

@@ -1,4 +1,4 @@
-# Welcome to your Lovable project
+# Ushna Dilshad — Student Portfolio
 
 This project was built with [Lovable](https://lovable.dev).
 
@@ -20,6 +20,24 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+## Editing the portfolio
+
+- `src/data/portfolio.ts`: all personal facts, interests, skill categories, projects, contact links, the `showAchievements` flag, and the single `contact.formEndpoint` setting.
+- `src/components/portfolio/`: individual Navbar, Hero, About, Education, Skills, Projects, Achievements, Contact, and Footer sections. Shared helpers live in `shared/`.
+- `src/styles.css`: lavender design tokens, typography, layout, and reduced-motion-aware animations.
+- `src/routes/index.tsx`: the single scrolling page and its share metadata.
+- `src/test/portfolio.test.ts`: education accuracy, safe link handling, placeholder honesty, and form validation checks. Run `npm test`.
+
+## Details still needed
+
+- Real email address.
+- Full LinkedIn profile URL and GitHub profile URL.
+- For each real project: title, short description, technologies, image or illustration, live project URL, and optional GitHub repository URL. All current cards are explicitly marked placeholders, not completed work.
+- Real achievements/certifications, if any. Set `showAchievements` to `false` to hide both the section and navigation item.
+- A form service endpoint to receive messages. Until supplied, valid submissions clearly say that nothing has been sent and retain the message. No backend or email delivery is included.
+
+Only the supplied program and semester are shown. No university, grades, usernames, awards, certificates, or completed projects have been invented. The illustration represents a decorative robot, not the portfolio owner.
 
 ## Built with
 

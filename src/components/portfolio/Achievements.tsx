@@ -1,0 +1,4 @@
+import { Award } from 'lucide-react';
+import { portfolio } from '@/data/portfolio';
+import { SectionHeading } from './shared/SectionHeading';
+export function Achievements() { if (!portfolio.showAchievements) return null; return <section id="achievements" className="section"><div className="page-width reveal"><SectionHeading eyebrow="Small steps, meaningful milestones" title="Achievements & Certifications" centered /><div className="achievement-placeholder"><span className="icon-tile shrink-0"><Award size={24} aria-hidden="true" /></span><div><span className="pill mb-2">Editable placeholder</span><h3>{portfolio.achievement.title}</h3><p>{portfolio.achievement.description}</p></div></div></div></section>; }

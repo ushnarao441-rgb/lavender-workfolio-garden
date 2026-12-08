@@ -1,0 +1,2 @@
+import { ShieldCheck } from 'lucide-react';
+export function Brand() { return <a className="brand" href="#home" aria-label="Ushna Dilshad — back to home"><span className="brand-mark"><ShieldCheck size={23} aria-hidden="true" /></span>Ushna<span className="text-primary">.</span></a>; }
