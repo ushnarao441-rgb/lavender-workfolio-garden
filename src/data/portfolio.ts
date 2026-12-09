@@ -34,9 +34,8 @@ export const portfolio = {
   achievement: { title: 'A space for future milestones', description: 'Placeholder: add your real achievements or certifications here. No achievements or certifications have been provided yet.' },
   contact: {
     introduction: 'A conversation, a shared idea, or a new learning opportunity — I’d love to connect.',
-    email: '',
-    linkedinUrl: '',
-    githubUrl: '',
+    email: 'ushnadilshad123@gmail.com',
+    githubUrl: 'https://github.com/ushnarao441-rgb',
     // FORM ENDPOINT: Add an HTTPS form service URL here when you are ready.
     formEndpoint: '',
   },

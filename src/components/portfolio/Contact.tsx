@@ -1,5 +1,5 @@
 import { useRef, useState, type FormEvent } from 'react';
-import { ArrowUpRight, Github, Linkedin, Mail, Send } from 'lucide-react';
+import { ArrowUpRight, Github, Mail, Send } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { emailLink, portfolio, safeWebUrl, validateContact, type ContactValues } from '@/data/portfolio';
 import { SectionHeading } from './shared/SectionHeading';
@@ -10,7 +10,7 @@ export function Contact() {
   const [status, setStatus] = useState('');
   const [busy, setBusy] = useState(false);
   const form = useRef<HTMLFormElement>(null);
-  const contacts = [ { name: 'Email', Icon: Mail, url: emailLink(portfolio.contact.email), label: portfolio.contact.email }, { name: 'LinkedIn', Icon: Linkedin, url: safeWebUrl(portfolio.contact.linkedinUrl), label: 'Connect on LinkedIn' }, { name: 'GitHub', Icon: Github, url: safeWebUrl(portfolio.contact.githubUrl), label: 'Find me on GitHub' } ];
+  const contacts = [ { name: 'Email', Icon: Mail, url: emailLink(portfolio.contact.email), label: portfolio.contact.email }, { name: 'GitHub', Icon: Github, url: safeWebUrl(portfolio.contact.githubUrl), label: 'Find me on GitHub' } ];
   async function submit(event: FormEvent) {
     event.preventDefault();
     setStatus('');

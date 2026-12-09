@@ -31,8 +31,7 @@ npm run dev
 
 ## Details still needed
 
-- Real email address.
-- Full LinkedIn profile URL and GitHub profile URL.
+- Real email address and GitHub profile URL — supplied and shown in the Contact section. LinkedIn is not part of this portfolio.
 - For each real project: title, short description, technologies, image or illustration, live project URL, and optional GitHub repository URL. All current cards are explicitly marked placeholders, not completed work.
 - Real achievements/certifications, if any. Set `showAchievements` to `false` to hide both the section and navigation item.
 - A form service endpoint to receive messages. Until supplied, valid submissions clearly say that nothing has been sent and retain the message. No backend or email delivery is included.

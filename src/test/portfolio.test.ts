@@ -5,9 +5,12 @@ describe('Portfolio honesty and form rules', () => {
   it('uses only the supplied education facts', () => {
     expect(portfolio.education).toEqual({ program: 'BS Cyber Security', semester: 'First Semester' });
   });
-  it('does not invent project or social URLs', () => {
+  it('uses only the supplied contact details and no LinkedIn', () => {
+    expect(portfolio.contact).toMatchObject({ email: 'ushnadilshad123@gmail.com', githubUrl: 'https://github.com/ushnarao441-rgb', formEndpoint: '' });
+    expect('linkedinUrl' in portfolio.contact).toBe(false);
+  });
+  it('does not invent project URLs', () => {
     expect(portfolio.projects.every(project => project.placeholder && project.url === '' && project.githubUrl === '')).toBe(true);
-    expect(portfolio.contact).toMatchObject({ email: '', linkedinUrl: '', githubUrl: '', formEndpoint: '' });
   });
   it('rejects empty required form fields', () => {
     expect(Object.keys(validateContact({ name: ' ', email: '', message: ' ' }))).toEqual(['name', 'email', 'message']);
