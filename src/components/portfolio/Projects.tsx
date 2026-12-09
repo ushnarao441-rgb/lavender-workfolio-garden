@@ -22,7 +22,7 @@ export function Projects() {
                 <h3>{project.title}</h3><p>{project.description}</p>
                 <div className="project-technologies">{project.technologies.map(tech => <span className="pill" key={tech}>{tech}</span>)}</div>
                 <div className="flex gap-2">
-                  {url ? <Button asChild variant="outline" size="sm"><a href={url} target="_blank" rel="noopener noreferrer">View Project <ArrowUpRight /></a></Button> : <Button variant="outline" size="sm" aria-label={`View ${project.title} details`} onClick={() => setSelected(project)}>View Details <ArrowUpRight aria-hidden="true" /></Button>}
+                  {url ? <Button asChild variant="outline" size="sm"><a href={url} target="_blank" rel="noopener noreferrer">View Project <ArrowUpRight /></a></Button> : project.showDetails && <Button variant="outline" size="sm" aria-label={`View ${project.title} details`} onClick={() => setSelected(project)}>View Details <ArrowUpRight aria-hidden="true" /></Button>}
                   {github && <Button asChild variant="ghost" size="icon"><a href={github} target="_blank" rel="noopener noreferrer" aria-label={`${project.title} GitHub repository`}><Github /></a></Button>}
                 </div>
               </div>
@@ -31,7 +31,7 @@ export function Projects() {
         </div>
       </div>
       <Dialog open={selected !== null} onOpenChange={open => { if (!open) setSelected(null); }}>
-        <DialogContent><DialogTitle>{selected?.title}</DialogTitle><DialogDescription>{selected?.description}</DialogDescription><p className="text-sm text-muted-foreground">No project link has been added yet.</p><Button onClick={() => setSelected(null)}>Back to portfolio</Button></DialogContent>
+        <DialogContent><DialogTitle>{selected?.title}</DialogTitle><DialogDescription>{selected?.description}</DialogDescription>{selected?.details && <p className="text-sm leading-relaxed">{selected.details}</p>}<Button onClick={() => setSelected(null)}>Back to portfolio</Button></DialogContent>
       </Dialog>
     </section>
   );

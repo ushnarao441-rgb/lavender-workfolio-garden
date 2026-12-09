@@ -6,6 +6,8 @@ export type Project = {
   url: string;
   githubUrl: string;
   placeholder: boolean;
+  details?: string;
+  showDetails: boolean;
   status: 'Completed' | 'In progress' | 'Project';
   illustration: 'laptop' | 'shield' | 'code';
 };
@@ -28,9 +30,9 @@ export const portfolio = {
     { category: 'Personal & Professional Skills', icon: 'personal', entries: ['Time Management', 'Problem Solving'] },
   ],
   projects: [
-    { id: 'project-1', title: 'Phishing Email Risk Scorer', description: 'A completed console-based project for scoring phishing email risk.', technologies: ['Console-based project'], url: '', githubUrl: '', placeholder: false, status: 'Completed', illustration: 'code' },
-    { id: 'project-2', title: 'Trekit', description: 'A travel agency website.', technologies: ['Travel website'], url: '', githubUrl: '', placeholder: false, status: 'Project', illustration: 'laptop' },
-    { id: 'project-3', title: 'PhishingGuard', description: 'A phishing email detector website, currently in progress.', technologies: ['Cybersecurity website'], url: '', githubUrl: '', placeholder: false, status: 'In progress', illustration: 'shield' },
+    { id: 'project-1', title: 'Phishing Email Risk Scorer', description: 'A completed console-based project for scoring phishing email risk.', technologies: ['C++', 'Console-based project'], url: '', githubUrl: '', placeholder: false, showDetails: true, details: 'In this project, an email is checked to see whether it is safe, suspicious or phishing. A report is made based on the rules I set that define a phishing email, and each email receives a score at the end. I used C++ to make this project.', status: 'Completed', illustration: 'code' },
+    { id: 'project-2', title: 'Trekit', description: 'A travel agency website.', technologies: ['HTML', 'CSS', 'JavaScript'], url: '', githubUrl: '', placeholder: false, showDetails: true, details: 'We used HTML, CSS and JavaScript to make this website. The website offers short tours with multiple facilities, and our main focus is the northern areas.', status: 'Project', illustration: 'laptop' },
+    { id: 'project-3', title: 'PhishingGuard', description: 'A phishing email detector website, currently in progress.', technologies: ['Cybersecurity website'], url: '', githubUrl: '', placeholder: false, showDetails: false, status: 'In progress', illustration: 'shield' },
   ] satisfies Project[],
   showAchievements: false,
   achievement: { title: 'A space for future milestones', description: 'Placeholder: add your real achievements or certifications here. No achievements or certifications have been provided yet.' },
