@@ -23,6 +23,7 @@ export const portfolio = {
   education: { program: 'BS Cyber Security', semester: 'First Semester' },
   skills: [
     { category: 'Programming & Development', icon: 'code', entries: ['C++ Programming', 'HTML', 'CSS'] },
+    { category: 'Cybersecurity Skills', icon: 'cyber', entries: ['Basic Linux Commands', 'Wireshark'] },
     { category: 'Creative Skills', icon: 'creative', entries: ['Basic Editing Skills'] },
     { category: 'Personal & Professional Skills', icon: 'personal', entries: ['Time Management', 'Problem Solving'] },
   ],

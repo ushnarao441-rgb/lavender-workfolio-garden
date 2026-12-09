@@ -16,6 +16,10 @@ describe('Portfolio honesty and form rules', () => {
     expect(portfolio.projects[0]).toMatchObject({ title: 'Phishing Email Risk Scorer', status: 'Completed', placeholder: false });
     expect(portfolio.projects[0]?.description).toContain('console-based');
   });
+  it('lists the two supplied cybersecurity skills as currently developing', () => {
+    const cyber = portfolio.skills.find(group => group.category === 'Cybersecurity Skills');
+    expect(cyber?.entries).toEqual(['Basic Linux Commands', 'Wireshark']);
+  });
   it('records Trekit without inventing its completion status', () => {
     expect(portfolio.projects[1]).toMatchObject({ title: 'Trekit', description: 'A travel agency website.', status: 'Project', placeholder: false });
   });
