@@ -32,8 +32,8 @@ npm run dev
 ## Details still needed
 
 - Real email address and GitHub profile URL — supplied and shown in the Contact section. LinkedIn is not part of this portfolio.
-- For each real project: title, short description, technologies, image or illustration, live project URL, and optional GitHub repository URL. All current cards are explicitly marked placeholders, not completed work.
-- Real achievements/certifications, if any. Set `showAchievements` to `false` to hide both the section and navigation item.
+- Projects supplied: Phishing Email Risk Scorer (completed console-based project), Trekit (travel agency website), and PhishingGuard (phishing email detector website in progress). Technologies and project/repository URLs have not been supplied. Trekit’s completion status is unspecified.
+- Achievements are removed from the page and navigation.
 - A form service endpoint to receive messages. Until supplied, valid submissions clearly say that nothing has been sent and retain the message. No backend or email delivery is included.
 
 Only the supplied program and semester are shown. No university, grades, usernames, awards, certificates, or completed projects have been invented. The illustration represents a decorative robot, not the portfolio owner.

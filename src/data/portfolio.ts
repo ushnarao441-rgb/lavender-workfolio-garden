@@ -6,6 +6,7 @@ export type Project = {
   url: string;
   githubUrl: string;
   placeholder: boolean;
+  status: 'Completed' | 'In progress' | 'Project';
   illustration: 'laptop' | 'shield' | 'code';
 };
 
@@ -26,11 +27,11 @@ export const portfolio = {
     { category: 'Personal & Professional Skills', icon: 'personal', entries: ['Time Management', 'Problem Solving'] },
   ],
   projects: [
-    { id: 'project-1', title: 'Your project title', description: 'Placeholder: replace with your project. Add what you built, what you learned, and the tools you used.', technologies: ['Technologies to add'], url: '', githubUrl: '', placeholder: true, illustration: 'laptop' },
-    { id: 'project-2', title: 'Your project title', description: 'Placeholder: replace with your project. Add what you built, what you learned, and the tools you used.', technologies: ['Technologies to add'], url: '', githubUrl: '', placeholder: true, illustration: 'shield' },
-    { id: 'project-3', title: 'Your project title', description: 'Placeholder: replace with your project. Add what you built, what you learned, and the tools you used.', technologies: ['Technologies to add'], url: '', githubUrl: '', placeholder: true, illustration: 'code' },
+    { id: 'project-1', title: 'Phishing Email Risk Scorer', description: 'A completed console-based project for scoring phishing email risk.', technologies: ['Console-based project'], url: '', githubUrl: '', placeholder: false, status: 'Completed', illustration: 'code' },
+    { id: 'project-2', title: 'Trekit', description: 'A travel agency website.', technologies: ['Travel website'], url: '', githubUrl: '', placeholder: false, status: 'Project', illustration: 'laptop' },
+    { id: 'project-3', title: 'PhishingGuard', description: 'A phishing email detector website, currently in progress.', technologies: ['Cybersecurity website'], url: '', githubUrl: '', placeholder: false, status: 'In progress', illustration: 'shield' },
   ] satisfies Project[],
-  showAchievements: true,
+  showAchievements: false,
   achievement: { title: 'A space for future milestones', description: 'Placeholder: add your real achievements or certifications here. No achievements or certifications have been provided yet.' },
   contact: {
     introduction: 'A conversation, a shared idea, or a new learning opportunity — I’d love to connect.',
