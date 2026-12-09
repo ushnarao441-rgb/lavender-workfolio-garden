@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { portfolio } from '@/data/portfolio';
 import { Brand } from './shared/Brand';
 
-const items = [['home', 'Home'], ['about', 'About'], ['education', 'Education'], ['skills', 'Skills'], ['projects', 'Projects'], ['achievements', 'Achievements'], ['contact', 'Contact']];
+const items = [['home', 'Home'], ['about', 'About'], ['education', 'Education'], ['skills', 'Skills'], ['projects', 'Projects'], ['activities', 'Activities'], ['achievements', 'Achievements'], ['contact', 'Contact']];
 export function Navbar() {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState('home');

@@ -255,6 +255,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--primary); outli
 .project-content h3 { font-size: 17px; font-weight: 600; margin-bottom: 9px; }
 .project-content p { font-size: 12px; color: var(--muted-foreground); line-height: 1.8; }
 .project-technologies { display: flex; gap: 6px; flex-wrap: wrap; margin-block: 18px; min-height: 25px; }
+.activity-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .achievement-placeholder { display: flex; gap: 20px; align-items: center; border: 1px dashed var(--lavender); padding: 30px; border-radius: 8px; max-width: 760px; margin-inline: auto; background: color-mix(in oklch, var(--card) 50%, transparent); }
 .achievement-placeholder h3 { font-size: 15px; font-weight: 500; margin-bottom: 6px; }
 .achievement-placeholder p { font-size: 12px; color: var(--muted-foreground); }

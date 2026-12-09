@@ -34,6 +34,11 @@ export const portfolio = {
     { id: 'project-2', title: 'Trekit', description: 'A travel agency website.', technologies: ['HTML', 'CSS', 'JavaScript'], url: '', githubUrl: '', placeholder: false, showDetails: true, details: 'We used HTML, CSS and JavaScript to make this website. The website offers short tours with multiple facilities, and our main focus is the northern areas.', status: 'Project', illustration: 'laptop' },
     { id: 'project-3', title: 'PhishingGuard', description: 'A phishing email detector website, currently in progress.', technologies: ['Cybersecurity website'], url: '', githubUrl: '', placeholder: false, showDetails: false, status: 'In progress', illustration: 'shield' },
   ] satisfies Project[],
+  activities: [
+    { title: 'Cyber Security Workshops', description: 'Attended workshops on cyber security, ethical hacking, penetration testing, and the basics of cyber security.', icon: 'workshop' },
+    { title: 'PCC Events at Air University', description: 'Attended PCC events held at Air University.', icon: 'event' },
+    { title: 'CTF (Capture the Flag) Competition', description: 'Participated in a Capture the Flag competition.', icon: 'flag' },
+  ] as const,
   showAchievements: false,
   achievement: { title: 'A space for future milestones', description: 'Placeholder: add your real achievements or certifications here. No achievements or certifications have been provided yet.' },
   contact: {
