@@ -21,6 +21,11 @@ npm i
 npm run dev
 ```
 
+## Deploying on Netlify
+
+Netlify runs `bun run build` and publishes `dist/client`, as configured in `netlify.toml`.
+Netlify builds use the Netlify TanStack Start Vite plugin for server-side rendering instead of Nitro. Other builds retain the Lovable/Nitro setup.
+
 ## Editing the portfolio
 
 - `src/data/portfolio.ts`: all personal facts, interests, skill categories, projects, contact links, the `showAchievements` flag, and the single `contact.formEndpoint` setting.
