@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import robot from '@/assets/study-robot.png.asset.json';
+import robot from '@/assets/study-robot.png';
 import { Navbar } from '@/components/portfolio/Navbar';
 import { Hero } from '@/components/portfolio/Hero';
 import { About } from '@/components/portfolio/About';
@@ -26,5 +26,5 @@ export const Route = createFileRoute("/")({
 
 // IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
-  return <><a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-100 focus:bg-card focus:p-3">Skip to main content</a><Navbar /><main id="main-content"><Hero illustration={robot.url} /><About /><Education /><Skills /><Projects /><Activities /><Contact /></main><Footer /></>;
+  return <><a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-100 focus:bg-card focus:p-3">Skip to main content</a><Navbar /><main id="main-content"><Hero illustration={robot} /><About /><Education /><Skills /><Projects /><Activities /><Contact /></main><Footer /></>;
 }
